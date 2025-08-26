@@ -2,7 +2,7 @@
 
 A modern, sleek *agency-style website clone* built with *HTML, **CSS, and minimal JavaScript (if any). Inspired by the **Fylla / Fylaa Agency Webflow Template*—a clean and responsive layout ideal for creative agencies, design studios, and freelancers.
 
-*Live Demo:* 
+*Live Demo:* https://fylaa-clone-jvt7.vercel.app/
 
 ---
 
@@ -32,6 +32,11 @@ This is a cloned version of the Fylaa/Fylla Agency template, customized to pract
 
 ---
 
+
+##  Project Structure (Sample)
+
+---
+
 ##  How to Run Locally
 
 1. Clone the repository:
@@ -47,6 +52,4 @@ npx http-server -p 5500
 
 
 
----
 
-##  Project Structure (Sample)
